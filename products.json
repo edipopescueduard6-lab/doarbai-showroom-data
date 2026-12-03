@@ -21261,7 +21261,7 @@
     "brand": "Havona",
     "category": "Lavoare, Obiecte sanitare",
     "boxId": "box-obiecte-sanitare",
-    "price": 3536,
+    "price": 3600,
     "currency": "RON",
     "image": "https://doarbai.ro/wp-content/uploads/2026/01/ed-2026-01-15T151349.097.jpg",
     "gallery": [],
@@ -21274,7 +21274,7 @@
       "Culoare": "Crem",
       "Material": "Jad"
     },
-    "regularPrice": 3536,
+    "regularPrice": 3600,
     "salePrice": null,
     "onSale": false,
     "discountPct": 0,
