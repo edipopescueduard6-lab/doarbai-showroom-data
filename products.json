@@ -20782,7 +20782,7 @@
     "stock": 4,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-04T04:01:04.653Z",
-    "stockStatus": "onbackorder",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "93b21b8db342a4b8",
     "stockUnit": "buc"
