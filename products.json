@@ -18991,7 +18991,7 @@
     "stock": 6,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-04T04:01:04.653Z",
-    "stockStatus": "onbackorder",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "d6fd464ce558a813",
     "stockUnit": "buc"
@@ -61907,7 +61907,7 @@
     "buyUrl": "https://doarbai.ro/produs/dusuri/paravane-de-dus-walk-in/paravan-dus-walk-in-ronal-sanswiss-easy-str4p-800x2000-mm-aur-periat-sticla-securizata-8mm-anticalcar/",
     "archived": false,
     "sku": "7630057580281",
-    "stockStatus": "onbackorder",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "876a5d8a7658cc46",
     "stock": 1,
