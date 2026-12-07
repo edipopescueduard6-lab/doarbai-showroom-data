@@ -374,7 +374,7 @@
     "brand": "Havona",
     "category": "Cazi baie, Cazi freestanding",
     "boxId": "",
-    "price": 9886,
+    "price": 7909,
     "currency": "RON",
     "image": "https://doarbai.ro/wp-content/uploads/2026/03/ed-2026-03-30T084522.973.jpg",
     "gallery": [
@@ -386,9 +386,9 @@
     "sku": "5943256001313",
     "badge": "NOU",
     "regularPrice": 9886,
-    "salePrice": null,
-    "onSale": false,
-    "discountPct": 0,
+    "salePrice": 7909,
+    "onSale": true,
+    "discountPct": 20,
     "archived": false,
     "stock": 3,
     "stockExact": true,
@@ -22838,7 +22838,7 @@
     "brand": "Havona",
     "category": "Cazi baie, Cazi freestanding",
     "boxId": "box-cazi",
-    "price": 17641,
+    "price": 13231,
     "currency": "RON",
     "image": "https://doarbai.ro/wp-content/uploads/2026/01/CADA-EDEN.jpg",
     "gallery": [
@@ -22864,9 +22864,9 @@
       "Montaj": "Freestanding"
     },
     "regularPrice": 17641,
-    "salePrice": null,
-    "onSale": false,
-    "discountPct": 0,
+    "salePrice": 13231,
+    "onSale": true,
+    "discountPct": 25,
     "archived": false,
     "stock": 3,
     "stockExact": true,
@@ -22882,7 +22882,7 @@
     "brand": "Havona",
     "category": "Cazi baie, Cazi freestanding",
     "boxId": "box-cazi",
-    "price": 16146,
+    "price": 12917,
     "currency": "RON",
     "image": "https://doarbai.ro/wp-content/uploads/2026/01/ed-2026-01-13T085637.075.jpg",
     "gallery": [
@@ -22898,9 +22898,9 @@
       "Finisaj": "Lucios"
     },
     "regularPrice": 16146,
-    "salePrice": null,
-    "onSale": false,
-    "discountPct": 0,
+    "salePrice": 12917,
+    "onSale": true,
+    "discountPct": 20,
     "archived": false,
     "stock": 3,
     "stockExact": true,
@@ -23440,7 +23440,7 @@
     "brand": "Havona",
     "category": "Cazi baie, Cazi freestanding",
     "boxId": "box-cazi",
-    "price": 16146,
+    "price": 11302,
     "currency": "RON",
     "image": "https://doarbai.ro/wp-content/uploads/2026/01/ChatGPT-Image-Jul-8-2026-03_18_27-PM.png",
     "gallery": [
@@ -23456,9 +23456,9 @@
       "Finisaj": "Lucios"
     },
     "regularPrice": 16146,
-    "salePrice": null,
-    "onSale": false,
-    "discountPct": 0,
+    "salePrice": 11302,
+    "onSale": true,
+    "discountPct": 30,
     "archived": false,
     "stock": 1,
     "stockExact": true,
@@ -46127,11 +46127,11 @@
     "brand": "Havona",
     "category": "Cazi baie, Cazi freestanding",
     "boxId": "box-showroom-demo",
-    "price": 17641,
+    "price": 13231,
     "regularPrice": 17641,
-    "salePrice": null,
-    "onSale": false,
-    "discountPct": 0,
+    "salePrice": 13231,
+    "onSale": true,
+    "discountPct": 25,
     "currency": "RON",
     "image": "https://doarbai.ro/wp-content/uploads/2026/05/ChatGPT-Image-Jul-13-2026-09_21_18-AM.png",
     "gallery": [
@@ -59235,7 +59235,6 @@
     "image": "https://doarbai.ro/wp-content/uploads/2026/07/01-50.jpg",
     "gallery": [
       "https://doarbai.ro/wp-content/uploads/2026/07/HBA8601-MB-unghi-stanga.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/HBA8601-MB-unghi-dreapta.jpg",
       "https://doarbai.ro/wp-content/uploads/2026/07/HBA8601-MB-detaliu.jpg"
     ],
     "description": "Portprosop de perete tip raft din alama, colectia BAROQUE, finisaj negru mat; raft cu patru bare de 10 mm si bara inferioara pentru prosop de 16 mm. Dimensiuni 590 x 229 x 119 mm, proiectie bara inferioara 145 mm, fixare cu doua rozete de 56 mm.\n\nPretul este pe bucata.\n\nPortprosop de perete tip raft din colectia BAROQUE, realizat din alama, cu finisaj negru mat.\n\nMontajul se face pe perete, prin cele doua rozete de fixare cu diametrul de 56 mm, cu suruburi si dibluri adecvate tipului de perete.",
@@ -60232,8 +60231,7 @@
     "image": "https://doarbai.ro/wp-content/uploads/2026/07/01-71.jpg",
     "gallery": [
       "https://doarbai.ro/wp-content/uploads/2026/07/HSC2012-CM-unghi-stanga.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/HSC2012-CM-unghi-dreapta.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/HSC2012-CM-detaliu.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/07/HSC2012-CM-unghi-dreapta.jpg"
     ],
     "description": "Portprosop dublu de perete, din otel inoxidabil SUS304, finisaj crom lucios; doua bare paralele, una cu profil patrat si una cu profil rotund, montaj pe perete pe placute patrate.\n\nPretul este pe bucata.\n\nPortprosop dublu de perete din colectia COVA HSC, brand Havona, realizat din otel inoxidabil SUS304, cu finisaj crom lucios.\n\nSe monteaza pe perete, deasupra cazii, langa dus sau langa lavoar.",
     "specs": {
@@ -60376,8 +60374,7 @@
     "image": "https://doarbai.ro/wp-content/uploads/2026/07/01-69.jpg",
     "gallery": [
       "https://doarbai.ro/wp-content/uploads/2026/07/HSC2010-CM-unghi-stanga.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/HSC2010-CM-unghi-dreapta.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/HSC2010-CM-detaliu.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/07/HSC2010-CM-unghi-dreapta.jpg"
     ],
     "description": "Portprosop de perete tip raft, din otel inoxidabil SUS304, finisaj crom lucios; polita din trei bare rotunde in rama cu profil patrat si bara inferioara pentru prosoapele in uz, montaj pe perete.\n\nPretul este pe bucata.\n\nPortprosop de perete tip raft din colectia COVA HSC, brand Havona, realizat integral din otel inoxidabil SUS304, cu finisaj crom lucios.\n\nSe monteaza pe perete, in zona de depozitare a prosoapelor, deasupra cazii sau langa dus.",
     "specs": {
