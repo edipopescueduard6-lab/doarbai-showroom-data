@@ -33989,7 +33989,7 @@
     "stock": 2,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-07T04:00:57.589Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "3b605fd766b3a8d7",
     "stockUnit": "buc"
