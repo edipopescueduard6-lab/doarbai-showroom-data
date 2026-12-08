@@ -33359,7 +33359,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-08T04:01:03.919Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "98870242ff484012",
     "stockUnit": "buc"
@@ -33987,7 +33987,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-08T04:01:03.919Z",
-    "stockStatus": "onbackorder",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "3b605fd766b3a8d7",
     "stockUnit": "buc"
