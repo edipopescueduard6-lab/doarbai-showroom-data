@@ -3683,7 +3683,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-11T04:01:01.524Z",
-    "stockStatus": "onbackorder",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "1980d75c61d34431",
     "specs": {
@@ -3887,7 +3887,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-11T04:01:01.524Z",
-    "stockStatus": "onbackorder",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "31e993677c958aeb",
     "stockUnit": "buc",
@@ -24471,7 +24471,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-11T04:01:01.524Z",
-    "stockStatus": "onbackorder",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "40880d9a41bff555",
     "stockUnit": "buc"
