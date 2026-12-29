@@ -7385,7 +7385,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "outofstock",
     "isVariation": false,
     "wcDescHash": "5dba42322d888a78",
     "stockUnit": "buc",
@@ -9388,10 +9388,11 @@
     "boxId": "",
     "price": 3550,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/03/ed-2026-03-10T122712.943.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/antao-lavoar-pe-blat-650-mm-morning-green-ceramicplus-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/03/ed-2026-03-10T122724.561.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/03/ed-2026-03-10T122200.881.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/antao-lavoar-pe-blat-650-mm-morning-green-ceramicplus-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/antao-lavoar-pe-blat-650-mm-morning-green-ceramicplus-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/antao-lavoar-pe-blat-650-mm-morning-green-ceramicplus-4.jpg"
     ],
     "description": "Lavoarul Antao pe blat imbina designul organic cu tehnologia ceramica moderna, oferind un element central elegant pentru baile contemporane.\n\nRealizat din TitanCeram, acest lavoar permite obtinerea unor margini subtiri si forme rafinate, mentinand in acelasi timp o rezistenta excelenta. Finisajul Morning Green CeramicPlus mat aduce un aspect natural si modern, usor de integrat in amenajari premium.\n\nModelul este destinat montajului pe blat si este ideal pentru baterii montate pe perete sau baterii inalte.\n\n## Lavoar pe blat Antao – design organic si eleganta contemporana ##\n\nModelul Antao este conceput pentru bai moderne in care designul si functionalitatea sunt la fel de importante. Forma ovala fluida si liniile subtile creeaza un aspect elegant si relaxant, inspirat din natura.\n\nFraza cheie lavoar pe blat antao descrie un produs premium destinat amenajarilor sofisticate si mobilierului de baie modern.\n\n## Tehnologie TitanCeram si suprafata CeramicPlus ##\n\nLavoarul este fabricat din TitanCeram, un material ceramic inovator care permite crearea unor forme subtiri si precise fara a compromite rezistenta structurala.\n\nSuprafata CeramicPlus ofera protectie suplimentara impotriva depunerilor de apa si murdarie, facilitand curatarea si mentinerea unui aspect impecabil in timp.\n\nFraza cheie lavoar pe blat antao evidentiaza un produs de baie premium realizat cu tehnologii moderne.\n\n## Avantaje principale ##\n\n• design oval modern si elegant\n• montaj pe blat pentru un aspect premium\n• realizat din TitanCeram rezistent\n• finisaj mat Morning Green CeramicPlus\n• suprafata usor de curatat\n• fara preaplin pentru design minimalist\n• compatibil cu baterii montate pe perete sau baterii inalte\n\n## Recomandari de utilizare ##\n\n• bai moderne sau minimaliste\n• mobilier baie premium\n• proiecte de design interior contemporane\n• hoteluri, spa-uri sau apartamente de lux\n• combinare cu baterii de lavoar inalte\n\n## Specificatii tehnice ##\n\nTip produs: lavoar pe blat\n\nColectie: Antao\n\nNumar articol: 4A7465R8\n\nMontaj: pe blat\n\nMaterial: TitanCeram\n\nFinisaj: Morning Green CeramicPlus mat\n\nLatime: 650 mm\n\nAdancime: 400 mm\n\nInaltime: 146 mm\n\nAdancime interioara: 115 mm\n\nPreaplin: nu\n\nGreutate: 12.40 kg\n\nEAN: 4062373907986\n\nInclude:\n\n• lavoar pe blat\n• set de fixare\n• sablon pentru decupaj blat\n• ventil scurgere fara inchidere cu capac ceramic\n\nCompatibil cu:\n\n• baterii montate pe perete\n• baterii lavoar inalte\n• mobilier baie Villeroy & Boch Antao",
     "inStock": true,
@@ -15406,7 +15407,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "0481445b3d405cfa",
     "stockUnit": "buc"
@@ -15469,7 +15470,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "b35b68e611fc92cf",
     "stockUnit": "buc"
@@ -18243,7 +18244,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "3d95470e1e412c8b",
     "stockUnit": "buc"
@@ -20848,7 +20849,7 @@
     "stock": 3,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "outofstock",
     "isVariation": false,
     "wcDescHash": "93b21b8db342a4b8",
     "stockUnit": "buc"
@@ -21561,7 +21562,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "e3bac6447ac025e2",
     "stockUnit": "buc"
@@ -21640,9 +21641,12 @@
     "boxId": "box-obiecte-sanitare",
     "price": 3819,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/01/ed-2026-01-14T144817.986.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-rubin-400x400x850-din-rasina-hand-made-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/01/ed-2026-01-28T153113.068.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-rubin-400x400x850-din-rasina-hand-made-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-rubin-400x400x850-din-rasina-hand-made-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-rubin-400x400x850-din-rasina-hand-made-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-rubin-400x400x850-din-rasina-hand-made-5.jpg"
     ],
     "description": "Lavoarul freestanding RUBIN este realizat hand-made din rășină și se remarcă prin efectul său vizual translucid și forma elegantă, sculpturală. Un lavoar premium, creat pentru băi moderne și proiecte de design interior cu personalitate.\n\nLavoar freestanding RUBIN, realizat hand-made din rășină\n\nLavoarul freestanding RUBIN este conceput pentru interioare contemporane și spații în care obiectele sanitare devin elemente de design. Lavoarul freestanding RUBIN atrage prin jocul de lumină, transparența controlată și silueta sa verticală, cu impact vizual puternic.\n\nFiecare lavoar este realizat hand-made din rășină. Procesul este atent controlat. Turnarea se face manual. Finisajele sunt realizate individual. Fiecare piesă este unică.\n\nRășina permite obținerea efectului translucid și a profunzimii cromatice. Suprafața este netedă, ușor de întreținut și plăcută la atingere. Dimensiunile de 400 × 400 × 850 mm fac acest model ideal pentru băi premium, hoteluri boutique, spații HoReCa și concepte de tip spa.\n\nMontajul freestanding oferă libertate totală de amplasare. Lavoarul poate fi poziționat ca piesă centrală. Sau ca element sculptural într-un decor minimalist. RUBIN se integrează perfect în proiecte de design interior care pun accent pe lumină, material și formă.\n\nRUBIN este un lavoar pentru spații expresive. Pentru băi de autor. Pentru proiecte care urmăresc un impact vizual puternic.\n\n## AVANTAJE PRINCIPALE ##\n\n• design sculptural cu efect translucid\n• realizat hand-made din rășină\n• montaj freestanding\n• impact vizual ridicat\n• piesă centrală pentru băi premium\n• fiecare lavoar este unic\n\n## RECOMANDĂRI DE UTILIZARE ##\n\n• băi rezidențiale premium\n• proiecte de design interior\n• hoteluri boutique\n• spații HoReCa și wellness\n• showroom-uri de amenajări\n• montaj profesional recomandat\n\n## SPECIFICAȚII TEHNICE ##\n\n• Model: RUBIN\n• Tip montaj: Freestanding\n• Formă: Cilindrică / sculpturală\n• Material: Rășină\n• Execuție: Hand-made\n• Dimensiuni: 400 × 400 × 850 mm",
     "inStock": true,
@@ -21777,14 +21781,12 @@
     "boxId": "box-obiecte-sanitare",
     "price": 4238,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/01/LAVOAR-SOLIN-PRINCIPAL.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-solin-400x400x850-din-compozit-hand-made-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/01/LAVOAR-SOLIN-DE-SUS.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/CADA-SOLIN-CU-LAVOAR-SOLIN-IIN-BAIE-COZY-1.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/LAVOAR-SOLIN-DETALIU-LA-SPALAT.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/CADA-SOLIN-CU-LAVOAR-SOLIN-IIN-BAIE-COZY-3-1.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/CADA-SOLIN-CU-LAVOAR-SOLIN-IIN-BAIE-COZY-2-1.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/LAVOAR-SOLIN-DETALIU.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-solin-400x400x850-din-compozit-hand-made-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-solin-400x400x850-din-compozit-hand-made-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-solin-400x400x850-din-compozit-hand-made-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-solin-400x400x850-din-compozit-hand-made-5.jpg"
     ],
     "description": "Lavoarul freestanding SOLIN este realizat hand-made din compozit și se remarcă prin textura verticală decorativă și aspectul artistic. Un lavoar premium, ideal pentru băi contemporane și spații cu identitate vizuală puternică.\n\nLavoar freestanding SOLIN, realizat hand-made din compozit\n\nLavoarul freestanding SOLIN este conceput pentru băi moderne. Lavoarul freestanding SOLIN devine un punct de atracție în spațiu. Volumul este compact. Forma este cilindrică. Suprafața este decorată cu relief vertical și inserții vizuale care creează un efect elegant și dinamic.\n\nFiecare lavoar este realizat hand-made din compozit. Procesul de fabricație implică turnare controlată și finisare manuală. Textura este prelucrată atent. Suprafețele sunt uniforme. Fiecare piesă este unică.\n\nForma verticală economisește spațiu. Utilizarea este ergonomică. Dimensiunile de 400 × 400 × 850 mm îl recomandă pentru băi premium, grupuri sanitare de design, hoteluri boutique și spații comerciale exclusiviste.\n\nMontajul freestanding permite libertate totală de amplasare. Lavoarul poate fi element central. Sau piesă de accent într-un concept arhitectural modern. Este potrivit atât pentru spații rezidențiale, cât și comerciale.\n\nSOLIN este un lavoar pentru interioare contemporane. Pentru spații curate. Pentru proiecte care pun accent pe textură și volum.\n\n## AVANTAJE PRINCIPALE ##\n\n• design decorativ cu relief vertical\n• aspect artistic, impact vizual ridicat\n• realizat hand-made din compozit\n• montaj freestanding\n• suprafață continuă, ușor de întreținut\n• fiecare lavoar este unic\n\n## RECOMANDĂRI DE UTILIZARE ##\n\n• băi rezidențiale premium\n• proiecte de design interior\n• hoteluri boutique\n• spații comerciale și HoReCa\n• montaj profesional recomandat\n\n## SPECIFICAȚII TEHNICE ##\n\n• Model: SOLIN\n• Tip montaj: Freestanding\n• Formă: Cilindrică\n• Material: Compozit\n• Execuție: Hand-made\n• Dimensiuni: 400 × 400 × 850 mm",
     "inStock": false,
@@ -21858,16 +21860,11 @@
     "boxId": "box-obiecte-sanitare",
     "price": 5989,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/01/LAVOARA-EDEN.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-din-compozit-eden-500x450x850-mm-havona-handmade-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/01/LAVOAR-EDEN-DE-SUS.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/LAVOAR-DIMENSIUNI-EDEN.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/CADA-LAVOAR-EDEN-3.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/CADA-LAVOAR-EDEN-4.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/CADA-LAVOAR-EDEN-2.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/LAVOAR-EDEN-PERSOANA-2.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/CADA-LAVOAR-EDEN.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/LAVOAR-EDEN-CU-PERSOANA.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-din-compozit-eden-500x450x850-mm-havona-handmade-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-din-compozit-eden-500x450x850-mm-havona-handmade-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-din-compozit-eden-500x450x850-mm-havona-handmade-4.jpg"
     ],
     "description": "Lavoarul freestanding EDEN este realizat hand-made din compozit și se remarcă prin volum organic și finisaj decorativ cu impact vizual puternic. Un lavoar premium, ideal pentru băi contemporane și spații de design exclusivist.\n\n## Lavoar freestanding din compozit, EDEN 500x450x850 mm, Havona, handmade ##\n\nLavoarul freestanding EDEN de la Havona este mai mult decat un obiect functional. Este o piesa de design creata pentru interioare moderne in care materialele, lumina si textura definesc atmosfera spatiului.\n\nRealizat handmade din compozit premium, lavoarul impresioneaza prin forma sculpturala si finisajele atent lucrate manual. Jocurile subtile dintre lumina si suprafata decorativa creeaza profunzime vizuala si evidentiaza caracterul exclusivist al colectiei EDEN.\n\nForma rotunjita si proportiile echilibrate ofera un aspect elegant si relaxat, iar montajul freestanding transforma lavoarul intr-un punct central al amenajarii. Dimensiunile de 500x450x850 mm il fac ideal pentru bai premium, hoteluri boutique sau proiecte contemporane unde fiecare detaliu conteaza.\n\nTextura exterioara adauga dinamica si personalitate, iar finisajele moderne permit integrarea usoara in interioare minimaliste, luxury sau inspirate din arhitectura organica. Fiecare piesa este realizata manual, ceea ce ofera unicitate si autenticitate fiecarui produs.\n\nEDEN este creat pentru spatii curate, elegante si expresive. Pentru bai in care designul transmite emotie si echilibru.",
     "inStock": true,
@@ -22035,7 +22032,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "f40ff2ff20e71064",
     "stockUnit": "buc"
@@ -22382,10 +22379,12 @@
     "boxId": "box-obiecte-sanitare",
     "price": 4500,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/01/ed-2026-01-14T092759.829.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-azuro-450x450x900-din-rasina-hand-made-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/01/ed-2026-01-14T092818.048.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/01/ed-2026-01-28T150340.222.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-azuro-450x450x900-din-rasina-hand-made-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-azuro-450x450x900-din-rasina-hand-made-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-azuro-450x450x900-din-rasina-hand-made-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-freestanding-azuro-450x450x900-din-rasina-hand-made-5.jpg"
     ],
     "description": "Lavoarul freestanding AZURO este realizat hand-made din rășină și se remarcă prin textura artistică și efectul see-through spectaculos. Un lavoar premium, creat pentru băi contemporane și spații cu identitate vizuală puternică.\n\n## Lavoar freestanding cilindric AZURO, realizat hand-made din rășină ##\n\nLavoarul AZURO este conceput pentru interioare moderne. Forma este cilindrică. Prezența este sculpturală. Textura este artistică. Lavoarul freestanding AZURO devine un element vizual central.\n\nFiecare lavoar este realizat hand-made din rășină. Procesul este controlat manual. Structura este turnată atent. Suprafețele sunt finisate cu precizie. Efectul see-through oferă profunzime și unicitate. Fiecare piesă este diferită.\n\nForma cilindrică oferă stabilitate. Cuva este bine proporționată. Utilizarea este confortabilă. Dimensiunile de 450 × 450 × 900 mm îl recomandă pentru băi premium, zone SPA și proiecte de design interior unde se urmărește impact vizual.\n\nMontajul freestanding permite poziționare liberă. Lavoarul poate fi amplasat central. Sau ca piesă-accent. Se integrează ușor în băi rezidențiale de lux, hoteluri boutique și spații comerciale exclusiviste.\n\nAZURO este un lavoar pentru proiecte curajoase. Pentru interioare contemporane. Pentru spații în care designul devine expresie.\n\n## AVANTAJE PRINCIPALE ##\n\n• design sculptural, cu impact vizual\n• efect see-through din rășină\n• realizat hand-made\n• formă cilindrică stabilă\n• piesă centrală pentru băi premium\n• fiecare lavoar este unic\n\n## RECOMANDĂRI DE UTILIZARE ##\n\n• băi rezidențiale premium\n• proiecte de design interior\n• hoteluri boutique\n• spații SPA și wellness\n• showroom-uri și spații comerciale de lux\n• montaj profesional recomandat\n\n## SPECIFICAȚII TEHNICE ##\n\n• Model: AZURO\n• Tip produs: Lavoar freestanding\n• Formă: Cilindrică\n• Material: Rășină (see-through)\n• Execuție: Hand-made\n• Dimensiuni: 450 × 450 × 900 mm",
     "inStock": true,
@@ -22795,7 +22794,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "onbackorder",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "fc6b3bff08f1554f",
     "stockUnit": "buc"
@@ -22870,7 +22869,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "outofstock",
     "isVariation": false,
     "wcDescHash": "005a9fca0b97b47f",
     "stockUnit": "buc"
@@ -23546,7 +23545,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "4db6d7ca9ef8613d",
     "stockUnit": "buc"
@@ -25560,7 +25559,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "outofstock",
     "isVariation": false,
     "wcDescHash": "06c1123e15c03837",
     "stockUnit": "buc"
@@ -27453,7 +27452,7 @@
     "stock": 2,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "3f79e3e9d54cd0f5",
     "stockUnit": "buc"
@@ -30242,7 +30241,7 @@
     "stock": 3,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "70ec759d884b81b3",
     "stockUnit": "buc"
@@ -30316,7 +30315,7 @@
     "stock": 2,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "1e5c498ec4c239c8",
     "stockUnit": "buc"
@@ -33166,9 +33165,13 @@
     "boxId": "box-obiecte-sanitare",
     "price": 1899,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2025/08/Acquabella-Opal-Quiz-lavoar.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-acquabella-on-top-burgundy-ackron-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2025/08/Acquabella-Opal-Quiz-lavoar-2.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-acquabella-on-top-burgundy-ackron-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-acquabella-on-top-burgundy-ackron-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-acquabella-on-top-burgundy-ackron-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-acquabella-on-top-burgundy-ackron-5.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-acquabella-on-top-burgundy-ackron-6.jpg"
     ],
     "description": "Lavoarul de blat Acquabella On-top BURGUNDY aduce un plus de rafinament și căldură băii tale. Fabricat din acron rezistent, cu design minimalist și finisaj premium.\n\nLavoarul de blat Acquabella On-top BURGUNDY este o alegere perfectă pentru băile contemporane, unde eleganța și funcționalitatea se îmbină armonios. Această versiune în nuanța Terracotta din colecția Season se remarcă prin tonul său cald și sofisticat. Inspirat din natură, acesta adaugă personalitate și rafinament oricărui spațiu de baie.\n\nRealizat din acron de înaltă calitate, lavoarul On-top garantează rezistență la șocuri mecanice, impacturi și temperaturi ridicate. Suprafața este tratată antibacterian conform standardului ISO 22196:2011. Astfel, îl face sigur și ușor de întreținut, chiar și în băile cu trafic intens.\n\nColecția On-top oferă mai multe forme disponibile – rotund, oval, pătrat și dreptunghiular – pentru a se adapta perfect stilului și nevoilor tale. Indiferent de formă, finisajul Terracotta aduce un plus de căldură și eleganță minimalistă. Acest lucru transformă lavoarul într-un punct central de design.\n\nTexturile disponibile – Soft sau Texturat – adaugă o notă arhitecturală distinctă. Posibilitatea de personalizare prin accesorii precum valvule click-clack Acquabella (crom, alb sau negru mat) completează perfect experiența.\n\nDimensiunile variază în funcție de formă. Procesul de fabricație poate genera o mică abatere de ±0,5%, subliniind caracterul premium și semi-artizanal al produsului.\n\nCu recunoaștere internațională în design și calitate, gama Acquabella este creată pentru a răspunde celor mai înalte standarde de estetică și durabilitate. Alegerea nuanței BURGUNDY din colecția Season face ca lavoarul să se integreze armonios. Se combină cu cada Opal Quiz BURGUNDY , pentru un ambient unitar și luxos.\n\nDacă îți dorești un lavoar premium, elegant și rezistent, care să aducă în baia ta căldură și stil mediteranean, Acquabella On-top BURGUNDY este soluția ideală.\n\n## Caracteristici principale ##\n\n• Tip produs: Lavoar de blat (On-top)\n• Culoare: BURGUNDY – Season Collection\n• Forme disponibile: Rotund, Oval, Pătrat, Dreptunghiular\n• Material: Acron (rezistent la șocuri și temperaturi)\n• Texturi: Soft / Beton\n• Certificat antibacterian ISO 22196:2011\n• Accesorii compatibile: Valvule click-clack Acquabella (crom, alb, negru)\n• Montaj: pe blat\n\n## Specificații tehnice ##\n\n• Material: Acron, hidroliză 0%\n• Rezistență: șocuri mecanice, impacturi, șocuri termice\n• Clasificare: UNE-EN 14527:2006 / UNE-EN 14516:2006 – Clasa 1–2\n• Dimensiuni: variabile în funcție de formă (±0,5%)\n• Instalare: pe blat",
     "inStock": true,
@@ -48115,7 +48118,7 @@
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
     "archived": false,
-    "stockStatus": "instock",
+    "stockStatus": "outofstock",
     "isVariation": false,
     "wcDescHash": "6514a0b5a0e8a0db",
     "stockUnit": "buc"
@@ -50568,11 +50571,13 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/12/5943256005632-lavoar-pe-blat-dreptunghiular-din-compozit-fibra-de-carbon-n-31388-01.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-dreptunghiular-fibra-de-carbon-negru-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/12/5943256005632-lavoar-pe-blat-dreptunghiular-din-compozit-fibra-de-carbon-n-31388-02.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/12/5943256005632-lavoar-pe-blat-dreptunghiular-din-compozit-fibra-de-carbon-n-31388-03.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/06/04.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-dreptunghiular-fibra-de-carbon-negru-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-dreptunghiular-fibra-de-carbon-negru-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-dreptunghiular-fibra-de-carbon-negru-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-dreptunghiular-fibra-de-carbon-negru-5.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-dreptunghiular-fibra-de-carbon-negru-6.jpg"
     ],
     "description": "Lavoar pe blat de design, formă dreptunghiulară cu profil subțire, realizat din compozit din fibră de carbon. Finisaj forjat, ideal pentru băi moderne și minimaliste.\n\nLavoar pe blat de design, cu formă dreptunghiulară și profil subțire, realizat din fibră de carbon cu aspect forjat,finisaj negru cu aspect forjat care îi conferă un aspect tactil distinct.\n\n• Tip produs: Lavoar pe blat\n• Material: Fibră de carbon\n• Finisaj / Culoare: Negru,forjat\n• Dimensiuni (L×l×Î): 550 × 350 × 150 mm\n• Montaj: Pe blat\n• Echipare / Scurgere: Fără orificiu pentru baterie; scurgere centrală\n• Dimensiuni ambalaj: 640 × 440 × 150 mm",
     "specs": {
@@ -50928,14 +50933,14 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/06/MCA9978-6.png",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-fibra-de-carbon-negru-600x350x190-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/06/MCA9978-3.png",
-      "https://doarbai.ro/wp-content/uploads/2026/06/MCA9978-2.png",
-      "https://doarbai.ro/wp-content/uploads/2026/06/MCA9978-1.png",
-      "https://doarbai.ro/wp-content/uploads/2026/06/LAVOAR-FIBRA-DE-CARBON-DOAR-IN-SET-6.png",
-      "https://doarbai.ro/wp-content/uploads/2026/06/MCA9978-5.png",
-      "https://doarbai.ro/wp-content/uploads/2026/12/5943256005397-lavoar-pe-blat-oval-din-compozit-fibra-de-carbon-negru-forja-31463-01.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-fibra-de-carbon-negru-600x350x190-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-fibra-de-carbon-negru-600x350x190-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-fibra-de-carbon-negru-600x350x190-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-fibra-de-carbon-negru-600x350x190-mm-5.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-fibra-de-carbon-negru-600x350x190-mm-6.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-fibra-de-carbon-negru-600x350x190-mm-7.jpg"
     ],
     "description": "Lavoar tip vas MonBlari MC-A9978 din fibră de carbon cu aspect forjat,culoare negru. Dimensiuni 600 × 350 × 190 mm. Design contemporan, montaj pe blat.\n\nLavoar tip vas din gama MonBlari, realizat din fibră de carbon, în culoarea negru cu aspect forjat. Design contemporan minimalist, pe blat.\n\n## Specificații tehnice ##\n\n• Brand: MonBlari\n• Tip produs: Lavoar tip vas\n• Material: Fibră de carbon\n• Culoare: Negru\n• Dimensiuni (L × l × h): 600 × 350 × 190 mm\n• Montaj: Pe blat\n\n## Proprietățile fibrei de carbon ##\n\n• Anti-derapant – suprafață sigură, aderentă chiar și udă.\n• Ultra-ușor – fibra de carbon are densitate redusă, manevrare și montaj facile.\n• Rezistență mecanică ridicată – raport rezistență–greutate excepțional.\n• Cald la atingere – confort tactil, fără senzația rece a ceramicii.\n• Impermeabil și neporos – nu absoarbe apa, igienic.\n• Rezistent la coroziune și umiditate – ideal pentru mediul din baie.\n• Suprafață texturată mată – rezistentă la zgârieturi, ușor de întreținut.",
     "specs": {
@@ -51247,14 +51252,13 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/MR-A8801-hero_left-1.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-riflat-din-compozit-alb-mat-560x360x160-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/MR-A8801-hero_right-1.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/MR-A8801-front-1.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/MR-A8801-top-1.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/MR-A8801-detail-1.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/MR-A8801-schita-1.png",
-      "https://doarbai.ro/wp-content/uploads/2026/07/MR-A8801-ambient-1.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-riflat-din-compozit-alb-mat-560x360x160-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-riflat-din-compozit-alb-mat-560x360x160-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-riflat-din-compozit-alb-mat-560x360x160-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-riflat-din-compozit-alb-mat-560x360x160-mm-5.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-tip-vas-riflat-din-compozit-alb-mat-560x360x160-mm-6.jpg"
     ],
     "description": "Lavoar tip vas riflat MonBlari MR-A8801 din compozit, culoare alb mat. Dimensiuni 560 × 360 × 160 mm. Design contemporan, montaj pe blat.\n\nLavoar tip vas din gama MonBlari, realizat din compozit, în culoarea alb mat. Design contemporan minimalist, pe blat. Suprafață riflată, cu canelură verticală decorativă.\n\n## Specificații tehnice ##\n\n• Brand: MonBlari\n• Tip produs: Lavoar tip vas\n• Material: Compozit\n• Culoare: Alb mat\n• Textură suprafață: Riflată (canelură verticală)\n• Dimensiuni (L × l × h): 560 × 360 × 160 mm\n• Montaj: Pe blat\n\n## Proprietățile pietrei sintetice ##\n\n• Suprafață neporoasă și igienică – nu reține murdăria, se curăță simplu.\n• Caldă la atingere – retenție termică bună, confort superior ceramicii.\n• Reparabilă – micile zgârieturi se pot șlefui ușor, redând finisajul.\n• Rezistentă la pete și la substanțele de curățare uzuale.\n• Finisaj mat catifelat – plăcut tactil, aspect premium.\n• Neporoasă și impermeabilă – potrivită pentru mediul umed din baie.",
     "specs": {
@@ -52070,10 +52074,12 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/ChatGPT-Image-15-iul.-2026-13_10_02.png",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-din-compozit-peach-600x350x190-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/ChatGPT-Image-15-iul.-2026-13_11_46.png",
-      "https://doarbai.ro/wp-content/uploads/2026/07/MR-A8878-schita-2.png"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-din-compozit-peach-600x350x190-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-din-compozit-peach-600x350x190-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-din-compozit-peach-600x350x190-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-pe-blat-din-compozit-peach-600x350x190-mm-5.jpg"
     ],
     "description": "Lavoar pe blat riflat MonBlari MR-A8878 din compozit, culoare peach. Dimensiuni 600 × 350 × 190 mm. Design contemporan, montaj pe blat.\n\nLavoar pe blat din gama MonBlari, realizat din compozit, în culoarea peach. Design contemporan minimalist, pe blat. Suprafață riflată, cu canelură verticală decorativă.\n\n## Specificații tehnice ##\n\n• Brand: MonBlari\n• Tip produs: Lavoar pe blat\n• Material: Compozit\n• Culoare: Peach\n• Textură suprafață: Riflată (canelură verticală)\n• Dimensiuni (L × l × h): 600 × 350 × 190 mm\n• Montaj: Pe blat\n\n## Proprietățile pietrei sintetice ##\n\n• Suprafață neporoasă și igienică – nu reține murdăria, se curăță simplu.\n• Caldă la atingere – retenție termică bună, confort superior ceramicii.\n• Reparabilă – micile zgârieturi se pot șlefui ușor, redând finisajul.\n• Rezistentă la pete și la substanțele de curățare uzuale.\n• Finisaj mat catifelat – plăcut tactil, aspect premium.\n• Neporoasă și impermeabilă – potrivită pentru mediul umed din baie.",
     "specs": {
@@ -54564,7 +54570,7 @@
     "buyUrl": "https://doarbai.ro/produs/accesorii-baie/cuiere-si-suporturi-prosoape/cuier-freestanding-din-otel-inoxidabil-alb-mat-cu-tava-din-acril-si-baza-din-marmura-naturala/",
     "archived": false,
     "sku": "5943256003430",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "e5c8e21b7dbaf279",
     "stock": 4,
@@ -61363,9 +61369,12 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-oval-din-marmura-naturala-lj09-top.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-naturala-in-straturi-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-oval-din-marmura-naturala-lj09-side.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-naturala-in-straturi-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-naturala-in-straturi-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-naturala-in-straturi-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-naturala-in-straturi-5.jpg"
     ],
     "description": "Lavoar elegant, realizat din marmura naturala, cu forma ovala si profil masiv. Nuantele de crem, maro si bej, dispuse in straturi si venaturi contrastante, ofera produsului un aspect sofisticat si il transforma intr-un element decorativ deosebit.\n\nLavoar oval din marmura naturala – 400 × 330 × 130 mm\n\nLavoar realizat din marmura naturala, cu nuanțe calde de crem, bej și maro, evidențiate de straturile și desenul unic al pietrei. Forma ovală, cu margini robuste și finisaj rustic, transformă fiecare piesă într-un element decorativ aparte, potrivit pentru băi cu design natural, mediteranean sau contemporan.\n\nFiind realizat din piatră naturală, fiecare lavoar poate prezenta variații de culoare, textură și venatură, acestea reprezentând caracteristici autentice ale materialului.",
     "specs": {},
@@ -61394,10 +61403,13 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-cu-forma-organica-din-jad-lj08.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-cu-forma-organica-din-jad-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-cu-forma-organica-din-jad-lj08-top.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-cu-forma-organica-din-jad-lj08-side.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-cu-forma-organica-din-jad-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-cu-forma-organica-din-jad-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-cu-forma-organica-din-jad-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-cu-forma-organica-din-jad-5.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-cu-forma-organica-din-jad-6.jpg"
     ],
     "description": "Lavoar decorativ realizat din jad, cu forma rotunda si profil sculptural, inspirat de aspectul natural al pietrei. Nuantele calde de crem si bej, impreuna cu venaturile translucide, ofera produsului un aspect elegant si distinct, potrivit pentru amenajari moderne, clasice sau de tip SPA.\n\nModelul este conceput pentru montaj pe blat, iar forma sa organica il transforma intr-un punct de atractie in orice amenajare. Suprafata finisata pune in valoare desenul natural al jadului, iar fiecare piesa poate prezenta diferente de culoare, transparenta si venaturi.",
     "specs": {},
@@ -61426,10 +61438,13 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-tip-bol-din-marmura-indian-green-450-h200-mm-lj07.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-tip-bol-din-marmura-indian-green-450xh200-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-tip-bol-din-marmura-indian-green-450-h200-mm-lj07-top.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-tip-bol-din-marmura-indian-green-450-h200-mm-lj07-side.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-tip-bol-din-marmura-indian-green-450xh200-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-tip-bol-din-marmura-indian-green-450xh200-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-tip-bol-din-marmura-indian-green-450xh200-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-tip-bol-din-marmura-indian-green-450xh200-mm-5.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-tip-bol-din-marmura-indian-green-450xh200-mm-6.jpg"
     ],
     "description": "Lavoar cu forma rotunda si profil inalt, realizat din marmura naturala Indian Green. Nuantele profunde de verde, completate de venaturi si insertii minerale specifice pietrei, ii ofera un aspect elegant si impunator, potrivit pentru amenajari moderne, clasice sau premium.\n\nModelul este destinat montajului pe blat si are dimensiunile Ø450 × H200 mm. Forma adanca asigura confort in utilizare, iar suprafata finisata evidentiaza textura naturala a marmurei. Fiecare piesa este unica si poate prezenta variatii de culoare, desen si venaturi.",
     "specs": {},
@@ -61458,10 +61473,12 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-oval-din-marmura-cuckoo-red-470-400-h130-mm-lj06.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-cuckoo-red-470x400xh130-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-oval-din-marmura-cuckoo-red-470-400-h130-mm-lj06-top.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-oval-din-marmura-cuckoo-red-470-400-h130-mm-lj06-side.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-cuckoo-red-470x400xh130-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-cuckoo-red-470x400xh130-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-cuckoo-red-470x400xh130-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-oval-din-marmura-cuckoo-red-470x400xh130-mm-5.jpg"
     ],
     "description": "Un lavoar spectaculos, realizat din marmura naturala neagra, cu puncte si venaturi albe, cu forma ovala neregulata si un desen mineral intens. Tonurile inchise, completate de venaturi contrastante, ofera fiecarei piese un aspect unic si transforma lavoarul intr-un element central al amenajarii.\n\nModelul este destinat montajului pe blat si are dimensiunile de 470 × 400 × H130 mm. Suprafata finisata pune in valoare textura marmurei, iar forma organica adauga personalitate spatiului. Fiind realizat din piatra naturala, pot exista variatii de culoare, venaturi si contur de la o piesa la alta.",
     "specs": {},
@@ -61490,9 +61507,13 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-din-jad-alb-400-h130-mm-lj05.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-din-jad-alb-400xh130-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-din-jad-alb-400-h130-mm-lj05-top.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-din-jad-alb-400xh130-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-din-jad-alb-400xh130-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-din-jad-alb-400xh130-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-din-jad-alb-400xh130-mm-5.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-din-jad-alb-400xh130-mm-6.jpg"
     ],
     "description": "Un lavoar cu forma rotunda si profil compact, realizat din jad galben, potrivit pentru amenajari in care se urmareste un aspect natural si elegant. Nuantele calde de galben-miere, completate de desenul specific pietrei, ofera produsului un caracter aparte si il transforma intr-un element decorativ de efect.\n\nModelul se monteaza pe blat si are dimensiunile Ø400 × H130 mm. Suprafata finisata scoate in evidenta textura naturala a materialului, iar forma adanca asigura o utilizare confortabila. Fiind realizat din piatra naturala, fiecare lavoar poate prezenta diferente de nuanta, venaturi si desen.",
     "specs": {},
@@ -61521,10 +61542,12 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-dreptunghiular-din-jad-galben-480-390-h130-mm-lj03.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-din-jad-galben-480x390xh130-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-dreptunghiular-din-jad-galben-480-390-h130-mm-lj03-top.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-dreptunghiular-din-jad-galben-480-390-h130-mm-lj03-side.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-din-jad-galben-480x390xh130-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-din-jad-galben-480x390xh130-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-din-jad-galben-480x390xh130-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-din-jad-galben-480x390xh130-mm-5.jpg"
     ],
     "description": "Completeaza amenajarea cu un lavoar elegant din jad galben, cu forma dreptunghiulara si colturi rotunjite. Nuantele calde de bej-auriu si desenul natural al pietrei ii ofera un aspect rafinat, potrivit pentru spatii moderne, clasice sau amenajari premium de tip SPA.\n\nLavoarul este conceput pentru montaj pe blat si are dimensiunile de 480 × 390 × H130 mm. Suprafata lucioasa pune in valoare textura naturala a materialului, iar forma generoasa asigura confort in utilizarea zilnica. Fiind realizat din piatra naturala, fiecare piesa poate prezenta variatii de culoare, venaturi si textura.",
     "specs": {},
@@ -61553,10 +61576,13 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-pe-blat-din-jad-alb-400-h130-mm-lj02.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-pe-blat-din-jad-alb-400xh130-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-pe-blat-din-jad-alb-400-h130-mm-lj02-top.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-rotund-pe-blat-din-jad-alb-400-h130-mm-lj02-side.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-pe-blat-din-jad-alb-400xh130-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-pe-blat-din-jad-alb-400xh130-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-pe-blat-din-jad-alb-400xh130-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-pe-blat-din-jad-alb-400xh130-mm-5.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-rotund-pe-blat-din-jad-alb-400xh130-mm-6.jpg"
     ],
     "description": "Completeaza amenajarea baii cu un lavoar elegant, realizat din jad alb, cu forma rotunda si design inspirat de piatra naturala. Nuantele deschise, usor translucide, si striatiile naturale ofera produsului un aspect rafinat si il transforma intr-un element decorativ potrivit pentru bai moderne, clasice sau amenajari de tip SPA.\n\nLavoarul este conceput pentru montaj pe blat si are diametrul de 400 mm si inaltimea de 130 mm. Forma compacta si armonioasa il face potrivit atat pentru bai rezidentiale, cat si pentru hoteluri, pensiuni sau spatii premium. Fiind realizat din piatra naturala, pot exista mici variatii de culoare, desen si textura de la o piesa la alta.",
     "specs": {},
@@ -61585,10 +61611,12 @@
     "onSale": false,
     "discountPct": 0,
     "currency": "RON",
-    "image": "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-dreptunghiular-pe-blat-din-jad-550-380-140-mm-lj01.jpg",
+    "image": "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-pe-blat-din-jad-550x380x140-mm-1.jpg",
     "gallery": [
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-dreptunghiular-pe-blat-din-jad-550-380-140-mm-lj01-top.jpg",
-      "https://doarbai.ro/wp-content/uploads/2026/07/lavoar-dreptunghiular-pe-blat-din-jad-550-380-140-mm-lj01-side.jpg"
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-pe-blat-din-jad-550x380x140-mm-2.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-pe-blat-din-jad-550x380x140-mm-3.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-pe-blat-din-jad-550x380x140-mm-4.jpg",
+      "https://doarbai.ro/wp-content/uploads/2026/12/lavoar-dreptunghiular-pe-blat-din-jad-550x380x140-mm-5.jpg"
     ],
     "description": "Completeaza amenajarea baii cu un lavoar elegant din jad, cu forma dreptunghiulara si colturi rotunjite. Nuantele naturale de bej si auriu, impreuna cu venaturile specifice pietrei, transforma fiecare piesa intr-un element decorativ unic, potrivit pentru bai moderne, clasice sau amenajari de tip SPA.\n\nLavoarul este conceput pentru montaj pe blat si are dimensiunile de 550 × 380 × 140 mm, oferind un spatiu generos si confortabil pentru utilizarea zilnica. Fiind realizat din piatra naturala, pot exista variatii de culoare, desen si textura, acestea reprezentand caracteristici firesti ale jadului si conferind autenticitate produsului.",
     "specs": {},
@@ -61847,7 +61875,7 @@
     "buyUrl": "https://doarbai.ro/produs/dusuri/paravane-de-dus-walk-in/paravan-dus-walk-in-ronal-sanswiss-easy-str4p-900x2000-mm-negru-sticla-securizata-8mm-anticalcar/",
     "archived": false,
     "sku": "76300423801000",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "19319aee493269a1",
     "stock": 1,
@@ -64718,7 +64746,7 @@
     "buyUrl": "https://doarbai.ro/produs/baterii-baie/baterii-bideu-dus-igienic/baterie-de-bideu-cu-dus-igienic-boet-auriu-periat/",
     "archived": false,
     "sku": "1000000010411",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "8bf18d6cb310c79a",
     "stock": 1,
@@ -64804,7 +64832,7 @@
     "buyUrl": "https://doarbai.ro/produs/baterii-baie/baterii-lavoar/baterie-de-lavoar-inoa-boet-auriu-periat/",
     "archived": false,
     "sku": "8430116010747",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "2fa94379ae740cd0",
     "stock": 6,
@@ -65006,7 +65034,7 @@
     "buyUrl": "https://doarbai.ro/produs/accesorii-baie/sifoane-ventile-si-racorduri/ventil-click-clack-boet-cupru-periat/",
     "archived": false,
     "sku": "1000000010404",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "9bbbe47cd34e2245",
     "stock": 1,
@@ -77049,7 +77077,7 @@
     "stock": 9,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "a0eddb4e428ffd94",
     "stockUnit": "buc"
@@ -77110,7 +77138,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "34341f9406832c3c",
     "stockUnit": "buc"
@@ -77141,7 +77169,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "48daa798e98d14d6",
     "stockUnit": "buc"
@@ -77202,7 +77230,7 @@
     "stock": 3,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "3c78a47f1ef68af6",
     "stockUnit": "buc"
@@ -77233,7 +77261,7 @@
     "stock": 19,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "e0ee405dee5179a5",
     "stockUnit": "buc"
@@ -77264,7 +77292,7 @@
     "stock": 3,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "aa4dddb5bcb3f1cf",
     "stockUnit": "buc"
@@ -77295,7 +77323,7 @@
     "stock": 3,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "5a6299f572bc63f7",
     "stockUnit": "buc"
@@ -77326,7 +77354,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "a30abb1327357ea8",
     "stockUnit": "buc"
@@ -77359,7 +77387,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "e9a6d20bdbc1f07e",
     "stockUnit": "buc"
@@ -77419,7 +77447,7 @@
     "stock": 4,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "5e8a3a417522e827",
     "stockUnit": "buc"
@@ -77450,7 +77478,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "318ff6b7961975e1",
     "stockUnit": "buc"
@@ -77482,7 +77510,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "05dda4e65780de99",
     "stockUnit": "buc"
@@ -77513,7 +77541,7 @@
     "stock": 4,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "ac180fa88849d7d8",
     "stockUnit": "buc"
@@ -77545,7 +77573,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "91e75ddab00a811c",
     "stockUnit": "buc"
@@ -77576,7 +77604,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "dc270a723ded8407",
     "stockUnit": "buc"
@@ -77607,7 +77635,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "d19ea93816f16b00",
     "stockUnit": "buc"
@@ -77638,7 +77666,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "80670da2e2d42607",
     "stockUnit": "buc"
@@ -77669,7 +77697,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "67de011d01cc883c",
     "stockUnit": "buc"
@@ -77700,7 +77728,7 @@
     "stock": 3,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "db32c10cd53b1af8",
     "stockUnit": "buc"
@@ -77731,7 +77759,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "ca4270e925f546ce",
     "stockUnit": "buc"
@@ -77762,7 +77790,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "5a5764698eff6a34",
     "stockUnit": "buc"
@@ -77793,7 +77821,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "4edf8f9bc5168f7d",
     "stockUnit": "buc"
@@ -77824,7 +77852,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "7530b0a338d90a02",
     "stockUnit": "buc"
@@ -77855,7 +77883,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "d40f15efaa8886c5",
     "stockUnit": "buc"
@@ -77886,7 +77914,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "49281a6c3581c8e3",
     "stockUnit": "buc"
@@ -77917,7 +77945,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "619c1695ee5109fe",
     "stockUnit": "buc"
@@ -77948,7 +77976,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "2ab9ab7a2dcd200e",
     "stockUnit": "buc"
@@ -77979,7 +78007,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "ea34b36d96ec844f",
     "stockUnit": "buc"
@@ -78010,7 +78038,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "d35e8b97edfb69a1",
     "stockUnit": "buc"
@@ -78041,7 +78069,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "ad52ffe80c838f9e",
     "stockUnit": "buc"
@@ -78072,7 +78100,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "00a70b5f85e9981b",
     "stockUnit": "buc"
@@ -78103,7 +78131,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "78452cb9a6c5122b",
     "stockUnit": "buc"
@@ -78134,7 +78162,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "3685c5ba735a636e",
     "stockUnit": "buc"
@@ -78165,7 +78193,7 @@
     "stock": 9,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "3b700fae4503155c",
     "stockUnit": "buc"
@@ -78196,7 +78224,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "a1afdaf84c6d90de",
     "stockUnit": "buc"
@@ -78227,7 +78255,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "b3902ad0a2a34f4d",
     "stockUnit": "buc"
@@ -78260,7 +78288,7 @@
     "stock": 9,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "a26498f219a4b789",
     "stockUnit": "buc"
@@ -78291,7 +78319,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "b9d57145dcdf3314",
     "stockUnit": "buc"
@@ -78322,7 +78350,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "27957130cce257e4",
     "stockUnit": "buc"
@@ -78353,7 +78381,7 @@
     "stock": 19,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "e8a980e60e18bc5f",
     "stockUnit": "buc"
@@ -78384,7 +78412,7 @@
     "stock": 20,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "bb2d0bce40d517cd",
     "stockUnit": "buc"
@@ -78415,7 +78443,7 @@
     "stock": 20,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "7b7227ee0548b1bc",
     "stockUnit": "buc"
@@ -78446,7 +78474,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "1a1402c1ecbbf5bc",
     "stockUnit": "buc"
@@ -78477,7 +78505,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "992913c2db43b69e",
     "stockUnit": "buc"
@@ -78562,7 +78590,7 @@
     "stock": 4,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "7d59d84e19a94230",
     "stockUnit": "buc"
@@ -78619,7 +78647,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "457edc8702b61a1e",
     "stockUnit": "buc"
@@ -78650,7 +78678,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "b3a9ce51e34622d8",
     "stockUnit": "buc"
@@ -78681,7 +78709,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "9361b2b6e0f865de",
     "stockUnit": "buc"
@@ -78743,7 +78771,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "8e1066602c73b923",
     "stockUnit": "buc"
@@ -78774,7 +78802,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "9eb2b1aac18da16d",
     "stockUnit": "buc"
@@ -78835,7 +78863,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "20c91a3adeca6ced",
     "stockUnit": "buc"
@@ -78866,7 +78894,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "58be7f15014d7835",
     "stockUnit": "buc"
@@ -78897,7 +78925,7 @@
     "stock": 10,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "b14ba70e3021d279",
     "stockUnit": "buc"
@@ -78920,7 +78948,7 @@
     ],
     "description": "Baterie monocomanda de bucatarie Eros BOET, finisaj negru mat, cu pipa rotativa si dus extractibil. Mecanism ceramic de 35 mm cu deschidere pe apa rece, debit la 3 bar de 10 l/min pe aerator si 12,2 l/min pe dus. Lungime pipa 290 mm, flexibile de 460 mm.\n\nBaterie monocomanda de bucatarie din gama Eros BOET, finisaj negru mat, cu pipa rotativa, dus extractibil si deschidere pe apa rece in pozitia centrala a manetei.\n\n• Brand: BOET\n• Colectie: Eros\n• Cod produs: 55671/N\n• Tip: Baterie monocomanda de bucatarie cu dus extractibil, montaj pe blat\n• Finisaj: Negru mat\n• Mecanism: Mecanism ceramic de 35 mm, cu deschidere pe apa rece in pozitia centrala a manetei\n• Pipa: Rotativa, cu dus extractibil\n• Debit la 3 bar - iesire aerator: 10 l/min amestec (8,8 l/min apa rece, 8,7 l/min apa calda)\n• Debit la 3 bar - iesire dus: 12,2 l/min amestec (10,3 l/min apa rece, 10 l/min apa calda)\n• Presiune de lucru: 1 - 5 bar, recomandat 3 bar\n• Temperatura apa calda: Recomandat 55 grade C, maxim 65 grade C\n• Rezistenta la presiune statica: Pana la 10 bar\n• Rezistenta la lovitura de berbec: 25 bar\n• Nivel de zgomot la 3 bar: Sub 20 dB\n• Racorduri: Flexibile de 460 mm\n• Lungime totala pipa: 290 mm\n• Diametru pipa: 29 mm\n• Diametru corp / baza: 44 mm / 54,5 mm\n• Prindere pe blat: Filet M32 x 1,5",
     "specs": {},
-    "inStock": false,
+    "inStock": true,
     "buyUrl": "https://doarbai.ro/produs/baterii-baie/baterie-de-bucatarie-cu-dus-extractibil-eros-boet-negru-mat/",
     "sku": "1000000014501",
     "badge": null,
@@ -78928,7 +78956,7 @@
     "stock": null,
     "stockExact": false,
     "stockUpdatedAt": null,
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "3630416dd75585b4"
   },
@@ -78959,7 +78987,7 @@
     "stock": 9,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "5a2c58560b9b487f",
     "stockUnit": "buc"
@@ -78990,7 +79018,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "b7cc9a4f2acb06d3",
     "stockUnit": "buc"
@@ -79021,7 +79049,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "921744430515d4bb",
     "stockUnit": "buc"
@@ -79053,7 +79081,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "925bdee3e3fdef2d",
     "stockUnit": "buc"
@@ -79084,7 +79112,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "23494d84e1df34e6",
     "stockUnit": "buc"
@@ -79116,7 +79144,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "24e4644359804426",
     "stockUnit": "buc"
@@ -79147,7 +79175,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "6f49064502449205",
     "stockUnit": "buc"
@@ -79180,7 +79208,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "a62f2bff9dc15caa",
     "stockUnit": "buc"
@@ -79211,7 +79239,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "273680cddbdc08b3",
     "stockUnit": "buc"
@@ -79242,7 +79270,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "851fa08a3d96db61",
     "stockUnit": "buc"
@@ -79274,7 +79302,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "f1f40369dc0cff24",
     "stockUnit": "buc"
@@ -79305,7 +79333,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "cd805f33d97617c3",
     "stockUnit": "buc"
@@ -79336,7 +79364,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "4535615b2f46221c",
     "stockUnit": "buc"
@@ -79367,7 +79395,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "593c82d709c9c714",
     "stockUnit": "buc"
@@ -79398,7 +79426,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "c4ed0caf1cce205d",
     "stockUnit": "buc"
@@ -79430,7 +79458,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "8863ea1b96bb3b9d",
     "stockUnit": "buc"
@@ -79461,7 +79489,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "fff826a0f3edf84d",
     "stockUnit": "buc"
@@ -79492,7 +79520,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "aea15fa9dc1c24c0",
     "stockUnit": "buc"
@@ -79525,7 +79553,7 @@
     "stock": 3,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "343881fb70034cfd",
     "stockUnit": "buc"
@@ -79556,7 +79584,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "c267cd9ceaf7be42",
     "stockUnit": "buc"
@@ -79587,7 +79615,7 @@
     "stock": 3,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "83893c8da52f8e54",
     "stockUnit": "buc"
@@ -79618,7 +79646,7 @@
     "stock": 4,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "8185a7d7ebead436",
     "stockUnit": "buc"
@@ -79650,7 +79678,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "b972ebd231cdf028",
     "stockUnit": "buc"
@@ -79681,7 +79709,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "2b79fa69d43a4dbb",
     "stockUnit": "buc"
@@ -79713,7 +79741,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "d8075273aa930ad2",
     "stockUnit": "buc"
@@ -79744,7 +79772,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "c543fabf73ea5b2d",
     "stockUnit": "buc"
@@ -79775,7 +79803,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "89373f97a0ab08f8",
     "stockUnit": "buc"
@@ -79806,7 +79834,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "2fe2a63b35a908c5",
     "stockUnit": "buc"
@@ -79837,7 +79865,7 @@
     "stock": 4,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "1f1fd1ed939a9ff0",
     "stockUnit": "buc"
@@ -79868,7 +79896,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "646da11748d069dd",
     "stockUnit": "buc"
@@ -79899,7 +79927,7 @@
     "stock": 5,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "185f603bb9e27db5",
     "stockUnit": "buc"
