@@ -3273,7 +3273,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "caf37d8e9f0627a9",
     "stockUnit": "buc",
@@ -4089,7 +4089,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "outofstock",
     "isVariation": false,
     "wcDescHash": "69db3e58115124b7",
     "stockUnit": "buc"
@@ -11206,7 +11206,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "2fbf1715228e3c2a",
     "stockUnit": "buc"
@@ -15211,7 +15211,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "5686fdd2d389ef18",
     "stockUnit": "buc"
@@ -18511,7 +18511,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "7bd264878c6e180a",
     "stockUnit": "buc"
@@ -18582,7 +18582,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "4ef11a8d33932634",
     "stockUnit": "buc"
@@ -21698,7 +21698,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "4ae2f90ae5e8fa1f",
     "stockUnit": "buc"
@@ -22220,7 +22220,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "4e6401f7aebe9338",
     "stockUnit": "buc"
@@ -29030,7 +29030,7 @@
     "stock": 0,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "8ca12d95f45c1282",
     "stockUnit": "buc"
@@ -30656,7 +30656,7 @@
     "stock": 1,
     "stockExact": true,
     "stockUpdatedAt": "2026-12-29T04:01:05.295Z",
-    "stockStatus": "outofstock",
+    "stockStatus": "instock",
     "isVariation": false,
     "wcDescHash": "c175b79058abb5a5",
     "stockUnit": "buc"
@@ -44848,7 +44848,7 @@
     "stock": null,
     "stockExact": false,
     "stockUpdatedAt": null,
-    "stockStatus": "instock",
+    "stockStatus": "onbackorder",
     "isVariation": false,
     "wcDescHash": "1eb8217f621ce1e5"
   },
